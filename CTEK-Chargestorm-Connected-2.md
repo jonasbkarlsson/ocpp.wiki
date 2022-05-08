@@ -15,7 +15,7 @@ Add picture of Configuration->Backend->Metering settings
 # Configure the OCPP integration
 
 # Changing the LED intensity
-* Create a Number helper in HA. (Assumed below to be named `input_number.ctek_light_intensity`.)
+* Create a Number helper in Home Assistant. (Assumed below to be named `input_number.ctek_light_intensity`.)
 * Automation to change the LED intensity
 ```
 alias: CTEK Light Intensity
@@ -33,7 +33,7 @@ mode: single
 ```
 
 # Locking the charging cable
-* Create a Toggle helper in HA. (Assumed below to be named `input_boolean.ctek_lock_cable`.)
+* Create a Toggle helper in Home Assistant. (Assumed below to be named `input_boolean.ctek_lock_cable`.)
 * Automation to lock the cable of outlet 1
 ```
 alias: CTEK Lock cable
