@@ -15,6 +15,22 @@ Add picture of Configuration->Backend->Metering settings
 # Configure the OCPP integration
 
 # Changing the LED intensity
+* Create a Number helper in HA. (Assumed below to be named `input_number.ctek_light_intensity`.)
+* Automation to change the LED intensity
+```
+alias: CTEK Light Intensity
+description: ''
+trigger:
+  - platform: state
+    entity_id: input_number.ctek_light_intensity
+condition: []
+action:
+  - service: ocpp.configure
+    data:
+      ocpp_key: LightIntensity
+      value: '{{ states(''input_number.ctek_light_intensity'') | int }}'
+mode: single
+```
 
 # Locking the charging cable
 * Create a Toggle helper in HA. (Assumed below to be named `input_boolean.ctek_lock_cable`.)
