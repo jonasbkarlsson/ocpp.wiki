@@ -1,3 +1,9 @@
-supported-devices
+# Configure the charging box
 
-CTEK Chargestorm Connected 2
+# Configure the OCPP integration
+
+# Changing the LED intesity
+
+# Locking the charging cable
+
+# Updating the firmware
