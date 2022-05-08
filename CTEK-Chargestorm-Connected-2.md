@@ -15,7 +15,7 @@ Add picture of Configuration->Backend->Metering settings
 # Configure the OCPP integration
 
 # Changing the LED intensity
-* Create a Number helper in Home Assistant. (Assumed below to be named `input_number.ctek_light_intensity`.)
+* Create a Number helper in Home Assistant. Assumed below to be named `input_number.ctek_light_intensity`.
 * Automation to change the LED intensity
 ```
 alias: CTEK Light Intensity
@@ -33,8 +33,8 @@ mode: single
 ```
 
 # Locking the charging cable
-* Create a Toggle helper in Home Assistant. (Assumed below to be named `input_boolean.ctek_lock_cable`.)
-* Automation to lock the cable of outlet 1
+* Create a Toggle helper in Home Assistant. Assumed below to be named `input_boolean.ctek_lock_cable`.
+* Automation to lock the cable of outlet 1. For outlet 2, replace `outlet/1/keep_cable_locked` with `outlet/2/keep_cable_locked`.
 ```
 alias: CTEK Lock cable
 description: ''
@@ -51,7 +51,7 @@ action:
       value: 1
 mode: single
 ```
-* Automation to unlock the cable of outlet 1
+* Automation to unlock the cable of outlet 1. For outlet 2, replace `outlet/1/keep_cable_locked` with `outlet/2/keep_cable_locked`.
 ```
 alias: CTEK Unlock cable
 description: ''
@@ -79,5 +79,5 @@ service: ocpp.update_firmware
 data:
   firmware_url: URL_TO_THE_BIN_FILE
 ```
-* One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored.
+* One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming port 8000 is open.
 * NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
