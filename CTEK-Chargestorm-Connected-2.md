@@ -71,3 +71,12 @@ mode: single
 * NOTE: The charging box needs to be restarted for the change to take effect.
 
 # Updating the firmware
+* Download the [firmware](https://www.ctek.com/se/e-mobility-mjukvara).
+* Extract the bin-file, and place it in a location where the charging box can reach it with an URL.
+* In Home Assistant, in Developer Tools -> Services, in YAML mode, call the following service:
+```
+service: ocpp.update_firmware
+data:
+  firmware_url: URL_TO_THE_BIN_FILE
+```
+* One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored.
