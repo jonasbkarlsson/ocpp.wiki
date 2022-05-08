@@ -1,5 +1,5 @@
 
-Links to [manual, firmware, driver to Windows](https://www.ctek.com/uk/e-mobility-software).
+Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobility-software).
 # Configure the charging box
 * Open to charging box.
 [[images/ConnectToCCU.jpg]]
