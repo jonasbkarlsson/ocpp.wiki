@@ -13,6 +13,11 @@ Add picture of Configuration->Backend->Metering settings
 
 
 # Configure the OCPP integration
+* See general instructions [here](https://github.com/lbbrhzn/ocpp/wiki/installation).
+* In the OCPP Configuration dialog window, change the `Charger point identity` to the XXX above and set the `Maximum charging current` to the relevant value.
+* In the OCPP Measurands dialog window, select the measurands according to the picture below.
+[[images/ocpp_configuration.jpg]]
+[[images/ocpp_measurands_ctek.jpg]]
 
 # Changing the LED intensity
 * Create a Number helper in Home Assistant. Assumed below to be named `input_number.ctek_light_intensity`.
