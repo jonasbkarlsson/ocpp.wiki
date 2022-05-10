@@ -38,6 +38,8 @@ mode: single
 ```
 
 # Locking the charging cable
+* For variants of the charging box that has outlets, it is possible to lock the cable to the charging box.
+* NOTE: The charging box needs to be restarted for the change to take effect.
 * Create a Toggle helper in Home Assistant. Assumed below to be named `input_boolean.ctek_lock_cable`.
 * Automation to lock the cable of outlet 1. For outlet 2, replace `outlet/1/keep_cable_locked` with `outlet/2/keep_cable_locked`.
 ```
@@ -73,7 +75,6 @@ action:
       value: 0
 mode: single
 ```
-* NOTE: The charging box needs to be restarted for the change to take effect.
 
 # Updating the firmware
 * Download the [firmware](https://www.ctek.com/se/e-mobility-mjukvara).
