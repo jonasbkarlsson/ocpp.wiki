@@ -87,3 +87,4 @@ data:
 ```
 * One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming that port 8000 is open.
 * NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
+* [Firmware R3.11.20](files/upgrade-ccu-ccu_R3.11.20.bin)
