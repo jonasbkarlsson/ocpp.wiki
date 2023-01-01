@@ -5,12 +5,12 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 * Connect a laptop to the charging box and log in.
 [[images/ConnectToCCU.jpg]]
 
-* In Configuration->Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"!
+* In Configuration->Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"! Also note the "Chargebox Identity" which will be needed when configuring the OCPP integration.
 * In Configuration->Backend->Metering settings, add all measurements that you would like to have. In the following, it is assumed that all measurements have been activated. [TODO: need to double check the actual settings...]
 
 # Configure the OCPP integration
 * See general instructions [here](https://github.com/lbbrhzn/ocpp/wiki/installation).
-* In the OCPP Configuration dialog window, change the `Charger point identity` to the XXX above and set the `Maximum charging current` to the relevant value.
+* In the OCPP Configuration dialog window, change the `Charger point identity` to the value seen in the "Chargebox Identity" field  in the "Backend setting" window above and set the `Maximum charging current` to the relevant value.
 * In the OCPP Measurands dialog window, select the measurands according to the picture below.
 [[images/ocpp_configuration.jpg]]
 [[images/ocpp_measurands_ctek.jpg]]
