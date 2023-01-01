@@ -1,7 +1,7 @@
 
 Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobility-software).
 # Configure the charging box
-* Open to charging box.
+* Open the charging box.
 * Connect a laptop to the charging box and log in.
 [[images/ConnectToCCU.jpg]]
 
