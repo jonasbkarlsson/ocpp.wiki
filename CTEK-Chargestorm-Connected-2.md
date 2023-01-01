@@ -5,10 +5,8 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 * Connect a laptop to the charging box and log in.
 [[images/ConnectToCCU.jpg]]
 
-Add picture of Configuration->Backend->Backend settings
-
-Add picture of Configuration->Backend->Metering settings
-
+* In Configuration->Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"!
+* In Configuration->Backend->Metering settings, add all measurements that you would like to have. In the following, it is assumed that all measurements have been activated. [TODO: need to double check the actual settings...]
 
 # Configure the OCPP integration
 * See general instructions [here](https://github.com/lbbrhzn/ocpp/wiki/installation).
