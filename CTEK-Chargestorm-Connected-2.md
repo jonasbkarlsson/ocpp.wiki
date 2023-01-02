@@ -5,8 +5,15 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 * Connect a laptop to the charging box and log in.
 [[images/ConnectToCCU.jpg]]
 
-* In Configuration->Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"! Also note the "Chargebox Identity" which will be needed when configuring the OCPP integration.
-* In Configuration->Backend->Metering settings, add all measurements that you would like to have. In the following, it is assumed that all measurements have been activated. [TODO: need to double check the actual settings...]
+* Click on Configuration on the left, and turn on Advanced settings.
+
+[[images/ctek_setup.jpg]]
+
+* In Backend, note the "Chargebox Identity" which will be needed when configuring the OCPP integration.
+* In Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"!
+* In Backend->Metering settings, add all measurands that you would like to have. In the following, it is assumed that all measurements have been activated for both the Clock Aligned Measurands and the Sampled Measureands. Set Clock Aligned Interval to 900 and Sample Interval to 60.
+
+[[images/ctek_backend.jpg]]
 
 # Configure the OCPP integration
 * See general instructions [here](https://github.com/lbbrhzn/ocpp/wiki/installation).
