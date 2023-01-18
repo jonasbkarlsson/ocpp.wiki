@@ -9,7 +9,6 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 
 [[images/ctek_setup.jpg]]
 
-* In Backend, note the "Chargebox Identity" which will be needed when configuring the OCPP integration.
 * In Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"!
 * In Backend->Metering settings, add all measurands that you would like to have. In the following, it is assumed that all measurements have been activated for both the Clock Aligned Measurands and the Sampled Measureands. Set Clock Aligned Interval to 900 and Sample Interval to 60.
 
@@ -17,7 +16,7 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 
 # Configure the OCPP integration
 * See general instructions [here](https://github.com/lbbrhzn/ocpp/wiki/installation).
-* In the OCPP Configuration dialog window, change the `Charger point identity` to the value seen in the "Chargebox Identity" field  in the "Backend setting" window above and set the `Maximum charging current` to the relevant value.
+* In the OCPP Configuration dialog window, it's recommended to keep the default value `charger` for the `Charger point identity` and set the `Maximum charging current` to the relevant value.
 * In the OCPP Measurands dialog window, select the measurands according to the picture below.
 [[images/ocpp_configuration.jpg]]
 [[images/ocpp_measurands_ctek.jpg]]
@@ -90,5 +89,5 @@ data:
 ```
 * One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming that port 8000 is open.
 * NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
-* [Firmware R3.13.0](files/upgrade-ccu-r3.13.0.bin)
+* [Firmware R3.14.0](files/upgrade-ccu-r3.14.bin)
 * [Firmware R3.11.20](files/upgrade-ccu-ccu_R3.11.20.bin)
