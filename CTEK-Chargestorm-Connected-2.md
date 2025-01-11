@@ -87,8 +87,9 @@ service: ocpp.update_firmware
 data:
   firmware_url: URL_TO_THE_BIN_FILE
 ```
-* One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming that port 8000 is open.
-* NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
+* One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming that port 8000 is open. 
+
+* Alternatively, one can use the URLs below.
 * [Firmware R4.7.0](files/upgrade-ccu-image-ccu-r4.7.0.bin)
-* [Firmware R3.14.0](files/upgrade-ccu-r3.14.bin)
-* [Firmware R3.11.20](files/upgrade-ccu-ccu_R3.11.20.bin)
+* [Firmware R3.19.2](files/upgrade-ccu-r3.19.2.bin)
+* NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
