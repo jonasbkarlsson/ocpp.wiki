@@ -27,15 +27,15 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 ```
 alias: CTEK Light Intensity
 description: ''
-trigger:
-  - platform: state
-    entity_id: input_number.ctek_light_intensity
+triggers:
+  - entity_id: input_number.ctek_light_intensity
+    trigger: state
 condition: []
-action:
-  - service: ocpp.configure
-    data:
+actions:
+  - data:
       ocpp_key: LightIntensity
-      value: '{{ states(''input_number.ctek_light_intensity'') | int }}'
+      value: "{{ states('input_number.ctek_light_intensity') | int }}"
+    action: ocpp.configure
 mode: single
 ```
 
@@ -47,34 +47,34 @@ mode: single
 ```
 alias: CTEK Lock cable
 description: ''
-trigger:
-  - platform: state
-    `entity_id: input_boolean.ctek_lock_cable`
-    `from: 'off'`
-    `to: 'on'`
+triggers:
+  - entity_id: input_boolean.ctek_lock_cable
+    from: "off"
+    to: "on"
+    trigger: state
 condition: []
-action:
-  - service: ocpp.configure
-    data:
+actions:
+  - data:
       ocpp_key: outlet/1/keep_cable_locked
       value: 1
+    action: ocpp.configure
 mode: single
 ```
 * Automation to unlock the cable of outlet 1. For outlet 2, replace `outlet/1/keep_cable_locked` with `outlet/2/keep_cable_locked`.
 ```
 alias: CTEK Unlock cable
 description: ''
-trigger:
-  - platform: state
-    entity_id: input_boolean.ctek_lock_cable
-    from: 'on'
-    to: 'off'
+triggers:
+  - entity_id: input_boolean.ctek_lock_cable
+    from: "on"
+    to: "off"
+    trigger: state
 condition: []
-action:
-  - service: ocpp.configure
-    data:
+actions:
+  - data:
       ocpp_key: outlet/1/keep_cable_locked
       value: 0
+    action: ocpp.configure
 mode: single
 ```
 
@@ -83,7 +83,7 @@ mode: single
 * Extract the bin-file, and place it in a location where the charging box can reach it with an URL.
 * In Home Assistant, in Developer Tools -> Services, in YAML mode, call the following service:
 ```
-service: ocpp.update_firmware
+action: ocpp.update_firmware
 data:
   firmware_url: URL_TO_THE_BIN_FILE
 ```
