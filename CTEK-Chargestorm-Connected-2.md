@@ -89,7 +89,13 @@ data:
 ```
 * One way to accomplish this is to run the command `python3 -m http.server 8000` in the folder where the bin-file is stored. Assuming that port 8000 is open. 
 
-* Alternatively, one can use the URLs below.
+* Alternatively, one can use the firmware locations below. For example, the R4.7.0 becomes the following:
+```
+action: ocpp.update_firmware
+data:
+  firmware_url: https://raw.githubusercontent.com/wiki/jonasbkarlsson/ocpp/files/upgrade-ccu-image-ccu-r4.7.0.bin
+```
+
+* Links to CTEK firmwares
 * [Firmware R4.7.0](files/upgrade-ccu-image-ccu-r4.7.0.bin)
 * [Firmware R3.19.2](files/upgrade-ccu-r3.19.2.bin)
-* NOTE: If CTEK would provide an URL directly to their bin-files, this would have been much easier...
