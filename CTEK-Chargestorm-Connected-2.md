@@ -9,6 +9,7 @@ Link to [manual, firmware and driver to Windows](https://www.ctek.com/uk/e-mobil
 
 [[images/ctek_setup.jpg]]
 
+* As of CTEK firmware r4.4.0, access to Web UI via Ethernet or WiFi can be enabled in Configuration->Advanced->Firewall by turning on "Allow Web UI on ethernet" or "Allow Web UI on wifi".
 * In Backend->Backend settings, change "Backend Endpoint" to point to port 9000 of your Home Assistant server, e.g., ws://192.168.178.1:9000 Note the "ws" instead of the default "wss"!
 * In Backend->Metering settings, add all measurands that you would like to have. In the following, it is assumed that all measurements have been activated for both the Clock Aligned Measurands and the Sampled Measureands. Set Clock Aligned Interval to 900 and Sample Interval to 60.
 
